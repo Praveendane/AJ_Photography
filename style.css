@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: white;
+  color: white;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: black;
+}
+
+.logo {
+  font-size: 28px;
+  color: gold;
+}
+
+/* NAV */
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+h2 {
+  color: gold;
+  margin-bottom: 10px;
+  font-size: 26px;
+}
+/* BANNER */
+.banner {
+  height: 450px;
+  background: url("banner.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  position: relative;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+.banner h1 {
+  font-size: 45px;
+  color: gold;
+}
+
+/* BUTTON */
+.btn {
+  padding: 10px;
+  background: gold;
+  border: none;
+  margin: 10px;
+  cursor: pointer;
+}
+
+/* SECTION */
+.movies {
+  padding: 40px;
+}
+
+/* ROW */
+.movie-row {
+  display: flex;
+  gap: 15px;
+  overflow-x: scroll;
+}
+
+.movie-row img {
+  width: 200px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.movie-row img:hover {
+  transform: scale(1.1);
+}
+
+/* PRICING */
+.pricing {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: black;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  text-align: center;
+}
+
+/* POPUP */
+#popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+#popup img {
+  width: 80%;
+  max-width: 500px;
+}
+
+/* INSTAGRAM */
+.insta-float {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: #e1306c;
+  padding: 15px;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  .banner {
+    height: 300px;
+    padding-left: 20px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .movie-row img {
+    width: 140px;
+  }
+
+  .pricing {
+    flex-direction: column;
+  }
+}

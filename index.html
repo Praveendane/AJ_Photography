@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <title>AJ Photography</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">AJ Photography</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner">
+      <div class="banner-content">
+        <h1>Love Beyond</h1>
+        <p>Capturing Beautiful Moments Forever</p>
+
+        <button class="btn">View Gallery</button>
+
+        <!-- ✅ FIXED WhatsApp -->
+        <a href="https://wa.me/917337065958" target="_blank">
+          <button class="btn">Book Now</button>
+        </a>
+      </div>
+    </section>
+
+    <!-- PRE WEDDING -->
+    <section class="movies">
+      <h2>Pre-Wedding Shoots</h2>
+
+      <div class="movie-row">
+        <img src="pic_1.jpeg" onclick="showImage(this.src)" />
+        <img src="pic_2.jpeg" onclick="showImage(this.src)" />
+        <img src="pic_3.jpeg" onclick="showImage(this.src)" />
+        <img src="pic_4.jpeg" onclick="showImage(this.src)" />
+      </div>
+    </section>
+
+    <!-- WEDDING -->
+    <section class="movies">
+      <h2>Wedding Shoots</h2>
+
+      <div class="movie-row">
+        <img src="wedding_1.jpeg" onclick="showImage(this.src)" />
+        <img src="wedding_2.jpeg" onclick="showImage(this.src)" />
+        <img src="wedding_3.jpeg" onclick="showImage(this.src)" />
+      </div>
+    </section>
+
+    <!-- INSTAGRAM FLOAT -->
+    <a
+      href="https://www.instagram.com/aj.stylzz/"
+      target="_blank"
+      class="insta-float"
+    >
+      📷
+    </a>
+    <div id="popup" onclick="closePopup()"><img id="popup-img" /></div>
+
+    <footer>
+      <p>© 2026 AJ Photography</p>
+    </footer>
+  </body>
+</html>
